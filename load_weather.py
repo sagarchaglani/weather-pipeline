@@ -2,8 +2,10 @@ import json
 import logging
 from datetime import datetime
 from pathlib import Path
-
+import os
 import psycopg
+
+DB = os.environ["WEATHER_DB_URL"]
 
 RAW_DIR = Path("data/raw")
 DB = "host=localhost port=5432 dbname=weather user=postgres password=postgres"
